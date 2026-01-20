@@ -1,0 +1,92 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #121212;
+  font-family: 'Roboto', sans-serif;
+}
+
+.form-container {
+  background-color: #2c364c;
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.website-logo-container{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.website-logo-login {
+  height: 50px;
+  width: 170px;
+}
+
+.login-heading {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #f8fafc;
+  margin-bottom: 8px;
+  margin-top: 16px;
+}
+
+.username-input-field,
+.password-input-field {
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid #64748b;
+  padding: 0 12px;
+  font-size: 14px;
+  color: #f8fafc;
+  background-color: transparent;
+  outline: none;
+}
+
+.username-input-field:focus,
+.password-input-field:focus {
+  border-color: #6366f1;
+}
+
+.login-button {
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  height: 40px;
+  margin-top: 24px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+  background-color: #6366f1;
+}
+
+.error-message {
+  font-size: 12px;
+  color: #ff0b37;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}

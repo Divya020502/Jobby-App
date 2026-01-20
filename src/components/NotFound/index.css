@@ -1,0 +1,48 @@
+/* src/components/NotFound/index.css */
+
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  background-color: #f8fafc; /* light background */
+  text-align: center;
+  padding: 20px;
+}
+
+.not-found-img {
+  width: 300px;
+  max-width: 80%;
+  margin-bottom: 20px;
+}
+
+.not-found-heading {
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  color: #272727;
+  margin-bottom: 10px;
+}
+
+.not-found-description {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.not-found-button {
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.not-found-button:hover {
+  background-color: #6366f1;
+}
